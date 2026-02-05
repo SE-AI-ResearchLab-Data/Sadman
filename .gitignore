@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Allow these folders/files
+!scripts/
+!scripts/**
+!readMe.md
+!.gitignore
