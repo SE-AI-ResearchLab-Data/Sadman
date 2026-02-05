@@ -4,6 +4,39 @@ This document provides a comprehensive guide for setting up the data infrastruct
 
 ---
 
+## 0. Project File Structure
+
+This section outlines the directory structure of the EGM Health project.
+
+```
+EGM Health/
+├── sakib/
+│   ├── 00_tsdb_data_and_event_logs/
+│   │   ├── 2025_04_04_prometheus_data/
+│   │   ├── 2025_10_30_failure_data_prometheus/
+│   │   └── 2025_11_12_pond_snapshots/
+│   ├── 01_full_txt_data/
+│   │   ├── 2025_04_04_prometheus_data/
+│   │   ├── 2025_10_30_failure_data_prometheus/
+│   │   └── 2025_11_12_pond_snapshots/
+│   ├── 02_filtered_txt_data_by_instances/
+│   │   ├── 2025_04_04_prometheus_data/
+│   │   ├── 2025_10_30_failure_data_prometheus/
+│   │   └── 2025_11_12_pond_snapshots/
+│   ├── 03_filtered_txt_data_to_timestamped_CSVs/
+│   │   ├── 2025_04_04_prometheus_data/
+│   │   ├── 2025_10_30_failure_data_prometheus/
+│   │   └── 2025_11_12_pond_snapshots/
+│   ├── inputs/
+│   ├── miscellaneous/
+│   ├── results/
+│   └── scripts/
+│       ├── EDA/
+│       ├── events-centric-patterns/
+│       └── metric-value-forecasting/
+```
+---
+
 ## 1. Prerequisites
 
 Before starting, ensure you have the following installed on your system:
